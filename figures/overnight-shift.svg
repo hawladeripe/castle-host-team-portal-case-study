@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="688" viewBox="0 0 1600 688" role="img" aria-labelledby="title desc">
+  <title id="title">One shift, two calendar dates</title>
+  <desc id="desc">A shift from 10 PM Tuesday to 2 AM Wednesday counts as four hours on Tuesday. The next business day begins at 6 AM Wednesday, Dhaka time.</desc>
+  <rect width="1600" height="688" fill="#F7F5EF"/>
+  <rect width="1600" height="10" fill="#006B61"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#152E36">
+    <text x="84" y="70" font-size="22" font-weight="bold" fill="#006B61">CASTLE HOST  /  OPERATIONS CASE STUDY</text>
+    <text x="82" y="160" font-family="DejaVu Serif, Georgia, serif" font-size="64">One shift, two calendar dates</text>
+    <text x="85" y="226" font-size="27" fill="#41585D">Illustrative coverage window   ·   Dhaka local time</text>
+    <g font-size="25" fill="#41585D">
+      <text x="85" y="283">6 AM</text>
+      <text x="442" y="283" text-anchor="middle">Noon</text>
+      <text x="800" y="283" text-anchor="middle">6 PM</text>
+      <text x="1158" y="283" text-anchor="middle">Midnight</text>
+      <text x="1515" y="283" text-anchor="end">6 AM</text>
+    </g>
+    <path d="M85 294v11 M442 294v11 M800 294v11 M1158 294v11 M1515 294v11" stroke="#9DACA9" stroke-width="2"/>
+    <rect x="85" y="308" width="1430" height="66" rx="12" fill="#D9E8E2"/>
+    <path d="M1158 308h345q12 0 12 12v42q0 12-12 12h-345z" fill="#D8E0EA"/>
+    <g font-size="25" font-weight="bold">
+      <text x="105" y="350">TUESDAY</text>
+      <text x="1178" y="350">WEDNESDAY</text>
+    </g>
+    <path d="M1158 377v103" stroke="#9DACA9" stroke-width="3" stroke-dasharray="7 5"/>
+    <path d="M85 430h1430" stroke="#B1BDBA" stroke-width="3"/>
+    <rect x="1038" y="405" width="239" height="50" rx="10" fill="#006B61"/>
+    <g font-size="24" font-weight="bold" text-anchor="middle">
+      <text x="1158" y="439" fill="#FFFFFF">4 hours</text>
+      <text x="1038" y="496" fill="#006B61">10 PM</text>
+      <text x="1277" y="496" fill="#006B61">2 AM</text>
+    </g>
+    <path d="M85 551h1430" stroke="#BEC8C2" stroke-width="2"/>
+    <text x="85" y="618" font-size="38" font-weight="bold">Count all four hours on Tuesday.</text>
+    <text x="85" y="662" font-size="23" fill="#41585D">The business day ends at 6 AM on Wednesday.</text>
+  </g>
+</svg>
