@@ -9,9 +9,10 @@
 | Keep attendance and leave entry in Slack | Members could keep using established team routines. The portal could add history and reporting without double entry. | A portal that displays current data still depends on an upstream workflow and a successful sync. Freshness and identity mismatches need to be visible. |
 | Keep the schedule that applied on each business date | An off day and an absence can look identical in an empty punch log. The assignment in effect supplies the missing context. | Publication must distinguish a draft, a future-effective plan and a historical plan. |
 | Use short names for reading and stable IDs for matching | A full name is cumbersome in a dense schedule. Nicknames are meaningful to colleagues but can be duplicated or changed. | Onboarding collects both identity and presentation data. Ambiguous matches require a human decision. |
-| Give the board and its printout different layouts | A screen can scroll horizontally through a long schedule. A paper handover must carry every date. | Print requires its own tests for clipped columns, date coverage and legibility. |
+| Give weekly plans, special plans and printouts layouts suited to their use | Weekdays across the top make a recurring pattern easy to compare. On a special plan, a date per row keeps a single day’s staffing together. | Paper size, orientation and the selected date range can change page breaks. Each combination needs a check for clipped assignments. |
 | Put the dashboard in My Profile and extension tools under UHE | The member’s overview and profile share an audience. Extension reporting, access and releases share an admin audience. | Each tab still needs its original permission checks and direct link. |
 | Acknowledge access changes across systems | Removing a portal account should end access to the companion extension. The extension service can occasionally be unavailable. | Operators need a pending state and retry behavior. A successful portal save cannot by itself prove remote revocation. |
+| Keep the final salary submission in the existing Google Form | Finance already receives each response with its invoice attachment. | The portal can prepare the amounts and PDF. The member still completes the upload and gets confirmation from Google. |
 
 ## What the performance tests measured
 
@@ -31,7 +32,9 @@ Fetching the schedules for the entire reporting period removed repeated lookups 
 | --- | --- |
 | Effective plans | Test scenarios covered the day before a special plan, both ends of its date range and the recurring plan’s return afterward. They also covered a draft, an unassigned member and an unrelated plan. |
 | Attendance classification | Report and export checks preserved hours worked on a day off, separated off days from absences and avoided finalizing an absence for the current business day. |
-| Long schedules | Browser and print fixtures included plans shorter and longer than one week, dense assignments and multi-page output. The relevant check was whether the last date and assignments reached the printout. |
+| Printed schedules | Twelve PDF configurations covered portrait and landscape, selected dates or weekdays, and several scaling choices. Checks counted assignments and half-day marks, verified the printed colors and headings, and looked for clipped text. A separate long-plan fixture covered 45 days. |
+| Personal calendars | Two fictional members received distinct feeds. Checks covered a draft edit, a published move, a cancellation, an overnight shift and link revocation. Calendar refresh timing depends on the subscriber. |
+| Salary requisitions | On the live host, adding and removing a custom credit updated and restored the total. A separate synthetic PDF check produced BDT 48,900 after the second of three advance installments. These checks exercised preparation through PDF generation. The member completes the final submission in Google. |
 | Role boundaries | Role-based route checks exercised admin access, manager and member denial on extension administration, and per-admin feature exceptions. Direct links and filtered traffic views were checked after the three UHE screens became tabs. |
 | Extension access | Isolated checks exercised grant, pause, resume, revocation and retry. A production delivery check confirmed one acknowledged change and zero pending at that moment. This was a point-in-time check. |
 
@@ -47,6 +50,7 @@ For the tab consolidation, the existing page addresses were preserved. The test 
 2. **How stale can a presence answer be during a normal working week?** Compare the event time, the last successful import and the time the consumer saw the change. Report a distribution of delays. A recent API response alone says little about upstream freshness.
 3. **How quickly do releases and revocations reach clients?** For releases, compare publication with the next version report. For access changes, compare the time requested with the first confirmation. Separate users who have yet to open the extension from failed deliveries.
 4. **What did the user experience gain?** Measure first meaningful display on representative phones and laptops, shift-selection response and time to prepare a full printed roster. The database-read benchmark supplies a technical baseline for a different question.
+5. **Does the salary workflow reduce rework?** Measure preparation time and count requests Finance returns for a missing attachment, incorrect amount or out-of-date payment details. Use aggregate counts to keep the review independent of individual pay.
 
 ## Evidence behind this edition
 

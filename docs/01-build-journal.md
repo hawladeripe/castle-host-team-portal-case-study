@@ -43,7 +43,7 @@ Admins gained clearer control of Team IDs and a way to link a new joiner’s Sla
 
 This was an important change in who could operate the system. A new joiner with missing hours became an issue an administrator could investigate from the portal. Correcting the identity link no longer depended on someone adjusting totals by hand.
 
-## December · Add planning, reporting and extension administration
+## December · Connect schedules, extension administration and salary requests
 
 | Date | Build step | Why it mattered |
 | --- | --- | --- |
@@ -52,6 +52,9 @@ This was an important change in who could operate the system. A new joiner with 
 | 6 Dec | Dashboard information moved into My Profile. Personal details gained an explicit edit action. Admin account management moved into Team Directory. Team ID sign-in, stored nicknames and separate roster and clocked-in feeds connected identity across tools. | Members had one starting point. Integrations could ask separately who belonged to the team and who appeared clocked in. |
 | 6–7 Dec | UHE message counts were brought into the portal from Supabase. Release publishing brought the extension package, release notes, download link and version reporting into one admin workflow. | Operations could inspect message volume and distribute an extension update from the same portal. |
 | 8 Dec | Portal admins gained control over extension invitations, pause and resume. Portal revocation was linked to UHE. Message Traffic, Extension Access and Releases became three tabs under UHE. | Offboarding covered both systems, and the portal could show when the extension service had acknowledged a change. |
+| Mid-Dec | I kept weekdays across the regular board and turned the special plan so each date had its own row. I put on-call coverage in the last column. The print view gained orientation, paper size, scale and range controls. | A supervisor could scan all the coverage for one date or print just the dates needed for a handover. |
+| Mid-Dec | Members gained a private iCalendar subscription in My Schedule. The feed follows published assignments, including on-call duty. | A member could add the link once. Rescheduled and cancelled shifts then reached their calendar when it next refreshed. |
+| By 18 Dec | Salary gained reusable payment details, addable credits, advance recovery and a requisition PDF. Admins review each payment-detail change and maintain the payer record. | Members could prepare the figures once while Finance continued receiving the PDF and response together in its original Google Form. |
 
 The next chapter traces the direction of each integration and explains which system answers each operational question.
 

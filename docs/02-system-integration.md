@@ -14,6 +14,9 @@ flowchart TD
     C --> D
     D --> P["Team Portal"]
     P --> O["Authorized Data API consumers"]
+    P -->|Published personal shifts| G["Subscribed calendar"]
+    P -->|Requisition PDF and prepared answers| M["Team member"]
+    M -->|Attach PDF and submit| F["Google Form"]
     E["UHE in property-management inboxes"] -->|Message counts and versions| S["Supabase"]
     S -->|Reporting data and confirmations| P
     P -->|Access decisions and release notices| S
@@ -32,6 +35,8 @@ The diagram shows business data flows. It omits hosting addresses, private inter
 | Portal → authorized API consumers | A scoped active roster or a clocked-in list. Both can carry Team ID, name, nickname, work email, department and designation. | A directory consumer can refresh membership. A presence consumer can interpret the most recent attendance signal together with feed freshness. |
 | UHE → Supabase → portal | Counts of messages sent in supported property-management inboxes, with time and sender context | Admins can compare volume by business day, shift, person or platform. The reporting requirement is a count. It does not require publishing guest conversations. |
 | Portal ↔ UHE services | A release version, notes and download link, or an admin’s access decision and its confirmation | Version reporting distinguishes publication from adoption. The access screen distinguishes a requested change from one the extension service has confirmed. |
+| My Schedule → subscribed calendar | The member’s published shifts and on-call days through a private iCalendar link | Google Calendar reads the feed on its own refresh cycle. An edit in the planner stays private until publication. |
+| Salary → member → Google Form | A requisition PDF, prepared form answers and approved payment details ready to copy | The member attaches the PDF and submits in Google. The form response is the submission record. The portal records the member’s separate acknowledgement. |
 
 ## From one import to a repeatable process
 
@@ -50,6 +55,12 @@ The two feeds also have different meanings. A clock-out helps close a work inter
 ## Property-management messaging
 
 UHE works alongside **Guesty, Hospitable and Hostaway**. It records message activity for the reporting flow. The portal reads aggregate counts from Supabase and groups them on the portal’s business-day boundary. No direct portal connection to each inbox is needed for this report. If a sender cannot be linked to a portal member, their traffic can remain visible under an unmatched grouping. A similar-looking name is insufficient evidence for assigning their activity to somebody else.
+
+## From a salary draft to a payable amount
+
+A member can save a draft while their first bank or mobile-wallet details await admin approval. Every later edit also requires approval. Until then, the portal uses the last approved details. Admins maintain the payer separately. A submitted requisition retains its original PDF if the payer or payment account changes later.
+
+The member adds standard or named custom credits and enters the deductions that apply. **Net amount payable = total credits − other deductions − salary advance recovery.** A company advance can be recovered from the next salary or over multiple monthly installments. The portal offers the installment due for the selected month. The outstanding balance falls when payroll records the actual withholding.
 
 ## Access, releases and freshness
 
