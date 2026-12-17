@@ -2,7 +2,7 @@
 
 [Case study home](../README.md)
 
-**Illustrative walkthrough.** River is a fictional team member. Every assignment, time and count below was invented for this case study.
+**Illustrative walkthrough.** River is a fictional team member. The assignments, times, message counts and pay amounts are illustrative.
 
 ## 1. Join the team
 
@@ -14,7 +14,9 @@ River opens **My Profile** to see a work overview and can read personal details 
 
 River normally covers Tuesday evenings on the recurring reservation plan. A supervisor prepares a ten-day special schedule. The draft can be reviewed while the published routine remains in effect. In the example, the new plan moves River’s Tuesday shift to **10 PM–2 AM** and leaves Thursday free.
 
-Once published and effective, the special schedule takes precedence over the recurring reservation plan for the covered dates. Other independent plans keep their own scope. The date columns scroll inside the schedule table. For a printed handover, the full date range and color cues are carried into the print layout.
+Once published and effective, the special schedule takes precedence over the recurring reservation plan for the covered dates. The supervisor finds Tuesday in the date column, reads across its shift times and checks the far-right **On call** column. All ten dates appear in one table. For a handover, the supervisor can print the full plan in landscape or choose a shorter date range.
+
+River opens **My Schedule → Calendar sync**, copies the private iCal link and subscribes in Google Calendar using **From URL**. If the supervisor later moves Tuesday’s shift, River sees the revised time after the change is published and Google next refreshes the subscription. The same link covers future changes.
 
 ## 3. Work across midnight
 
@@ -40,7 +42,13 @@ An authorized directory integration includes River on the active roster througho
 
 Suppose River sends nine guest messages during the shift. Message Traffic can put the nine in Tuesday’s overnight coverage and the appropriate platform group. The count answers a workload question. It cannot establish that River worked four hours or that nine guests were served.
 
-## 6. End access
+## 6. Prepare a monthly salary request
+
+River selects the pay month in **Salary**. A replacement payment account is awaiting approval, so the requisition uses River’s last approved account. River adds BDT 48,000 in monthly pay and a BDT 2,400 custom allowance. An earlier BDT 4,500 advance is being recovered in three equal installments. River applies the second BDT 1,500 installment, bringing the net request to **BDT 48,900**.
+
+The unused bonus line drops out of the PDF. River checks the total, downloads the requisition, opens the original Google Form with the prepared answers, attaches the PDF and submits. Google confirms receipt. Payroll records the installment separately once it has been withheld.
+
+## 7. End access
 
 When River leaves, the admin offboards the portal account. The linked extension receives a revocation request. While the extension service has yet to acknowledge it, the portal shows the change as pending. After confirmation, an already signed-in client loses access to live data on its next protected request. The administrator has a way to distinguish a completed offboarding step from one still awaiting delivery.
 
