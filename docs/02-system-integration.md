@@ -62,6 +62,10 @@ A member can save a draft while their first bank or mobile-wallet details await 
 
 The member adds standard or named custom credits and enters the deductions that apply. **Net amount payable = total credits − other deductions − salary advance recovery.** A company advance can be recovered from the next salary or over multiple monthly installments. The portal offers the installment due for the selected month. The outstanding balance falls when payroll records the actual withholding.
 
+The international-pay update treats the invoice and the advance as separate records. A member chooses their pay currency on the first invoice. Saving it sets the default for new months. Changing a draft's currency prompts the member to clear its amounts and enter new ones. Yen uses whole units, rupees use two decimal places, and Kuwaiti dinars use three.
+
+For an advance in another currency, the member enters the agreed deduction in the invoice currency. The PDF keeps the original scheduled installment beside that deduction. The form receives the numeric net amount, and the attached PDF identifies the currency. Payroll reduces the original advance balance only after recording the withholding.
+
 ## Access, releases and freshness
 
 - **Access.** An admin can invite or pause an extension user independently of the person’s portal work. Suspension, offboarding or deletion of a portal account initiates revocation for the linked extension identity. A pending change remains visible and can be retried. Once confirmed, access to live extension data is blocked on the next protected request.
