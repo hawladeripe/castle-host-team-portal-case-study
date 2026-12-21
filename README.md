@@ -28,4 +28,6 @@ Castle Host launched the first portal on **16 August 2026**. By **18 December**,
 - **Members can prepare a salary request from their own records.** The portal reuses approved payment details, totals the credits and deductions entered, and generates a PDF. The member attaches it and submits the original Google Form.
 - **Admins have one destination for UHE.** Message Traffic, Extension Access and Releases share a single navigation entry. A portal account revocation also starts revocation of linked extension access, with a visible pending state until confirmed.
 
+Multi-currency salary requisitions went live on 22 December 2026. Members choose their pay currency at the top of the invoice. If an advance was issued in another currency, the PDF shows the scheduled installment in its original currency alongside the agreed deduction in the invoice currency.
+
 A 30-day benchmark reduced attendance-report database reads from **154 to 6**, with the same output rows. Its scope, method and limitations are documented in the [evidence chapter](docs/04-decisions-and-results.md).
