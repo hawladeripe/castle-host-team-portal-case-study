@@ -48,6 +48,8 @@ River selects the pay month in **Salary**. A replacement payment account is awai
 
 The unused bonus line drops out of the PDF. River checks the total, downloads the requisition, opens the original Google Form with the prepared answers, attaches the PDF and submits. Google confirms receipt. Payroll records the installment separately once it has been withheld.
 
+In a second fictional example, River is paid in PKR and has an advance in KWD. The month’s original installment is KWD 0.333. With PKR 10.30 in credits and an agreed deduction of PKR 2.05, the invoice comes to **PKR 8.25**. The PDF shows the two currencies together. Finance can trace the PKR deduction back to the KWD installment without inferring an exchange rate.
+
 ## 7. End access
 
 When River leaves, the admin offboards the portal account. The linked extension receives a revocation request. While the extension service has yet to acknowledge it, the portal shows the change as pending. After confirmation, an already signed-in client loses access to live data on its next protected request. The administrator has a way to distinguish a completed offboarding step from one still awaiting delivery.
