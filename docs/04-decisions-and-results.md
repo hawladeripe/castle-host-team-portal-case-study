@@ -13,6 +13,7 @@
 | Put the dashboard in My Profile and extension tools under UHE | The member’s overview and profile share an audience. Extension reporting, access and releases share an admin audience. | Each tab still needs its original permission checks and direct link. |
 | Acknowledge access changes across systems | Removing a portal account should end access to the companion extension. The extension service can occasionally be unavailable. | Operators need a pending state and retry behavior. A successful portal save cannot by itself prove remote revocation. |
 | Keep the final salary submission in the existing Google Form | Finance already receives each response with its invoice attachment. | The portal can prepare the amounts and PDF. The member still completes the upload and gets confirmation from Google. |
+| Record the currency of each invoice and advance | Team members are paid in different currencies. A country or currency symbol alone cannot establish the agreed denomination. | Members enter an agreed equivalent when payroll recovers an advance in another currency. |
 
 ## What the performance tests measured
 
@@ -35,6 +36,8 @@ Fetching the schedules for the entire reporting period removed repeated lookups 
 | Printed schedules | Twelve PDF configurations covered portrait and landscape, selected dates or weekdays, and several scaling choices. Checks counted assignments and half-day marks, verified the printed colors and headings, and looked for clipped text. A separate long-plan fixture covered 45 days. |
 | Personal calendars | Two fictional members received distinct feeds. Checks covered a draft edit, a published move, a cancellation, an overnight shift and link revocation. Calendar refresh timing depends on the subscriber. |
 | Salary requisitions | On the live host, adding and removing a custom credit updated and restored the total. A separate synthetic PDF check produced BDT 48,900 after the second of three advance installments. These checks exercised preparation through PDF generation. The member completes the final submission in Google. |
+| International salary requests | In isolated tests, KWD 1.001 split into recoveries of 0.333, 0.333 and 0.335. Japanese-yen form amounts used whole units. PKR and LKR retained two decimals. A second recovery confirmation left the balance unchanged. A submitted KWD invoice retained its original PDF after the member selected another pay currency. |
+| Live currency selector | On 22 December, the released editor offered 155 currencies. Selecting JPY set the amount increment to 1. Selecting KWD changed the increment to 0.001 and updated the invoice labels. |
 | Role boundaries | Role-based route checks exercised admin access, manager and member denial on extension administration, and per-admin feature exceptions. Direct links and filtered traffic views were checked after the three UHE screens became tabs. |
 | Extension access | Isolated checks exercised grant, pause, resume, revocation and retry. A production delivery check confirmed one acknowledged change and zero pending at that moment. This was a point-in-time check. |
 

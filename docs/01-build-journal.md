@@ -55,6 +55,8 @@ This was an important change in who could operate the system. A new joiner with 
 | Mid-Dec | I kept weekdays across the regular board and turned the special plan so each date had its own row. I put on-call coverage in the last column. The print view gained orientation, paper size, scale and range controls. | A supervisor could scan all the coverage for one date or print just the dates needed for a handover. |
 | Mid-Dec | Members gained a private iCalendar subscription in My Schedule. The feed follows published assignments, including on-call duty. | A member could add the link once. Rescheduled and cancelled shifts then reached their calendar when it next refreshed. |
 | By 18 Dec | Salary gained reusable payment details, addable credits, advance recovery and a requisition PDF. Admins review each payment-detail change and maintain the payer record. | Members could prepare the figures once while Finance continued receiving the PDF and response together in its original Google Form. |
+| 19 Dec · tested | The team moved the currency selector into the invoice heading and carried each advance's original currency through approval, disbursement and recovery. | A teammate paid in rupees can see the amount Finance will receive. Payroll can still reconcile an installment against the amount and currency originally advanced. |
+| 22 Dec · deployed | We released the multi-currency invoice editor and verified the currency selector on the live portal. | Members can now prepare requisitions in any of 155 supported currencies. The amount fields follow the precision of the currency they choose. |
 
 The next chapter traces the direction of each integration and explains which system answers each operational question.
 
